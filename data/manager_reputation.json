@@ -1,0 +1,120 @@
+{
+  "header": {
+    "title": "Reputation History",
+    "windowLabel": "24 Months",
+    "currentScore": 78,
+    "totalPoints": 100,
+    "levelLabel": "Experienced Coach",
+    "lastUpdated": "Mar 24, 2026",
+    "seasonDelta": "+12 Season"
+  },
+  "components": [
+    {
+      "label": "Overall",
+      "score": 78,
+      "subtitle": "Experienced Coach"
+    }
+  ],
+  "componentScores": [
+    {
+      "label": "MEDIA",
+      "score": 72,
+      "colorHint": "amber",
+      "recent": "+5 · +8 · 0 · +3",
+      "windowDays": 30
+    },
+    {
+      "label": "FANS",
+      "score": 84,
+      "colorHint": "green",
+      "recent": "+5 · +8 · 0 · +3",
+      "windowDays": 30
+    },
+    {
+      "label": "BOARD",
+      "score": 76,
+      "colorHint": "white",
+      "recent": "+5 · +8 · 0 · +3",
+      "windowDays": 30
+    },
+    {
+      "label": "PEERS",
+      "score": 81,
+      "colorHint": "pink",
+      "recent": "+5 · +8 · 0 · +3",
+      "windowDays": 30
+    }
+  ],
+  "trajectory": {
+    "windowLabel": "Last 24 Months",
+    "axisMin": 0,
+    "axisMax": 100,
+    "axisStep": 25,
+    "series": [
+      {
+        "label": "Overall",
+        "colorHint": "white",
+        "points": [
+          { "label": "Apr24", "value": 60 },
+          { "label": "Aug24", "value": 65 },
+          { "label": "Dec24", "value": 68 },
+          { "label": "Apr25", "value": 70 },
+          { "label": "Aug25", "value": 72 },
+          { "label": "Dec25", "value": 75 },
+          { "label": "Apr26", "value": 78 }
+        ]
+      },
+      {
+        "label": "Media",
+        "colorHint": "amber",
+        "points": [
+          { "label": "Apr24", "value": 55 },
+          { "label": "Aug24", "value": 75 },
+          { "label": "Dec24", "value": 45 },
+          { "label": "Apr25", "value": 80 },
+          { "label": "Aug25", "value": 50 },
+          { "label": "Dec25", "value": 78 },
+          { "label": "Apr26", "value": 72 }
+        ]
+      },
+      {
+        "label": "Fans",
+        "colorHint": "green",
+        "points": [
+          { "label": "Apr24", "value": 65 },
+          { "label": "Aug24", "value": 70 },
+          { "label": "Dec24", "value": 75 },
+          { "label": "Apr25", "value": 78 },
+          { "label": "Aug25", "value": 80 },
+          { "label": "Dec25", "value": 82 },
+          { "label": "Apr26", "value": 84 }
+        ]
+      },
+      {
+        "label": "Board",
+        "colorHint": "blue",
+        "points": [
+          { "label": "Apr24", "value": 60 },
+          { "label": "Aug24", "value": 62 },
+          { "label": "Dec24", "value": 65 },
+          { "label": "Apr25", "value": 68 },
+          { "label": "Aug25", "value": 70 },
+          { "label": "Dec25", "value": 73 },
+          { "label": "Apr26", "value": 76 }
+        ]
+      }
+    ],
+    "annotations": [
+      { "label": "Ranji 2024", "x": "Apr24", "y": 60, "delta": "+6" },
+      { "label": "Loss vs CSK", "x": "Aug24", "y": 45, "delta": "-4" },
+      { "label": "IPL 2025 (lost final)", "x": "Aug25", "y": 50, "delta": "-3" },
+      { "label": "Captaincy", "x": "Dec25", "y": 75, "delta": "+8" },
+      { "label": "IPL 2026", "x": "Apr26", "y": 78, "delta": "+14" }
+    ]
+  },
+  "actions": [
+    { "label": "OPEN PRESS HISTORY", "kind": "primary" },
+    { "label": "EXPORT TRAJECTORY", "kind": "outline" },
+    { "label": "ARCHIVE", "kind": "outline" }
+  ]
+}

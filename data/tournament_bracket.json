@@ -1,0 +1,59 @@
+{
+  "tournament": {
+    "name": "The Legends Cricket Cup",
+    "phase": "Play-offs",
+    "season": "2024"
+  },
+  "groups": [
+    {
+      "name": "Group A",
+      "entries": [
+        { "team": "Mumbai Warriors", "played": 6, "won": 5, "lost": 1, "points": 10, "nrr": 1.42, "qualified": true },
+        { "team": "Sydney Sixers", "played": 6, "won": 4, "lost": 2, "points": 8, "nrr": 0.85, "qualified": true },
+        { "team": "Chennai Lions", "played": 6, "won": 3, "lost": 3, "points": 6, "nrr": 0.12, "qualified": false },
+        { "team": "Cape Town Stars", "played": 6, "won": 0, "lost": 6, "points": 0, "nrr": -2.31, "qualified": false }
+      ]
+    },
+    {
+      "name": "Group B",
+      "entries": [
+        { "team": "Bangalore Royals", "played": 6, "won": 5, "lost": 1, "points": 10, "nrr": 1.20, "qualified": true },
+        { "team": "Karachi Kings", "played": 6, "won": 4, "lost": 2, "points": 8, "nrr": 0.50, "qualified": true },
+        { "team": "Melbourne Stars", "played": 6, "won": 2, "lost": 4, "points": 4, "nrr": -0.41, "qualified": false },
+        { "team": "Auckland Aces", "played": 6, "won": 1, "lost": 5, "points": 2, "nrr": -1.45, "qualified": false }
+      ]
+    }
+  ],
+  "knockout": {
+    "quarterFinals": [
+      { "id": "QF1", "date": "Oct 12 14:00 GMT", "teamA": "Mumbai Warriors", "teamB": "Sydney Sixers", "rankA": 1, "rankB": 8, "played": false },
+      { "id": "QF2", "date": "Oct 12 14:00 GMT", "teamA": "Mumbai Warriors", "teamB": "Sydney Sixers", "rankA": 1, "rankB": 8, "played": false },
+      { "id": "QF3", "date": "Oct 12 14:00 GMT", "teamA": "Mumbai Warriors", "teamB": "Sydney Sixers", "rankA": 1, "rankB": 8, "played": false },
+      { "id": "QF4", "date": "Oct 12 14:00 GMT", "teamA": "Mumbai Warriors", "teamB": "Sydney Sixers", "rankA": 1, "rankB": 8, "played": false }
+    ],
+    "semiFinals": [
+      { "id": "SF1", "date": "Oct 12 14:00 GMT", "teamA": "Team A", "teamB": "Team B", "rankA": 1, "rankB": 8, "played": false },
+      { "id": "SF2", "date": "Oct 12 18:00 GMT", "teamA": "Team A", "teamB": "Team B", "rankA": 1, "rankB": 8, "played": false }
+    ],
+    "final": {
+      "id": "FINAL",
+      "date": "Nov 05 18:00 GMT",
+      "teamA": "Team A",
+      "teamB": "Team B",
+      "rankA": 1,
+      "rankB": 8,
+      "played": false
+    }
+  },
+  "user": {
+    "profileName": "Captain R. Sharma",
+    "rank": 15,
+    "points": 4520
+  },
+  "liveStatus": [
+    { "label": "QF1 Winner", "complete": true },
+    { "label": "SF1 Winner", "complete": true },
+    { "label": "SF2 Winner", "complete": true },
+    { "label": "SF4 Winner", "complete": true }
+  ]
+}
